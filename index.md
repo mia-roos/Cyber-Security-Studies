@@ -37,6 +37,10 @@ title: Cybersecurity Learning Portfolio
 
 <p class="entry-description">Exploring public-key cryptography, hybrid encryption, practical OpenPGP encryption and decryption, and secure password management across devices.</p>
 
+### [H6 Mature]({{ '/h6.html' | relative_url }})
+
+<p class="entry-description">Exploring cybersecurity maturity assessment using Traficom's Cybermeter, with a focus on identity and access management, multidisciplinary collaboration and healthcare cybersecurity.</p>
+
 ## Learning diary
 
 What I tried, what I learned and what I want to explore next.
