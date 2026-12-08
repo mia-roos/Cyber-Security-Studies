@@ -76,7 +76,7 @@ My dream course would be built around four interconnected dimensions: technology
 
 #### 01 – Technology
 
-Understanding the technical foundations of cyber security.
+Understanding the basic technical foundations of cyber security.
 
 - Linux and virtual environments
 - Networks and digital infrastructure
@@ -120,7 +120,7 @@ Exploring cyber security through scientific research and multidisciplinary colla
 - Evaluation and impact
 - Research and innovation
 
-These four dimensions should not be considered separate areas. I would like to understand how they interact and how their interaction could contribute to sustainable organizational cyber resilience.
+These four dimensions should not be considered separate areas. I would like to understand how they interact and how their interaction could contribute to sustainable organizational cyber resilience and wellbeing at work.
 
 ---
 
@@ -167,7 +167,7 @@ I believe that learning becomes more meaningful when students understand the con
 
 One of the exercises would focus on the relationship between individual behaviour and collective security.
 
-Students would explore everyday cyber security practices, including:
+Participants would explore everyday cyber security practices, including:
 
 - Password management and authentication
 - Passkeys and multi-factor authentication
@@ -223,9 +223,9 @@ I would also like to explore how theories and frameworks from healthcare safety 
 
 For example, healthcare organizations have long been concerned with patient safety, incident reporting, organizational learning and the relationship between human behaviour and complex systems.
 
-I would be interested in exploring what cyber security could learn from these perspectives.
+I would be interested in exploring how cyber security is connected to employees' wellbeing at work and what is possible to learn from these perspectives.
 
-The course would also encourage students to critically evaluate existing frameworks and develop new conceptual approaches based on their own professional interests.
+The course would also encourage participants to critically evaluate existing frameworks and develop new conceptual approaches based on their own professional interests and surroundings.
 
 ---
 
@@ -282,7 +282,7 @@ Four central dimensions of my current research are:
 
 I would like to explore whether these dimensions could provide a conceptual starting point for investigating the human and organizational foundations of cyber resilience.
 
-I am particularly interested in the relationship between individual wellbeing, organizational conditions, technological environments and collective security.
+I am particularly interested in the relationship between individual wellbeing, organizational conditions, technological environments and collective security practices.
 
 #### Potential theoretical foundations
 
@@ -312,7 +312,7 @@ I would be interested in exploring whether organizational conditions that suppor
 
 #### Cyber security and wellbeing
 
-One of the perspectives I would particularly like to investigate is the potential bidirectional relationship between employee wellbeing and cyber security.
+One of the perspectives I would particularly like to investigate is the relationship between employee wellbeing and cyber security.
 
 Could employee wellbeing support secure behaviour?
 
@@ -328,7 +328,7 @@ My aim would be to explore cyber security as part of a broader understanding of 
 
 ![Human and Organizational Foundations of Cyber Resilience](images/h7-research-model.png)
 
-*Figure 1. Human and Organizational Foundations of Cyber Resilience. Preliminary conceptual model for future multidisciplinary research. Mia Roos, 2026.*
+*Figure 1. SecuDream™ – Built on Trust. My dream cyber security course and a preliminary conceptual model for future multidisciplinary research. Concept and content: Mia Roos (2026). Illustration created with the assistance of generative AI.*
 
 The conceptual model represents an initial research idea. The proposed relationships are hypothetical and require further theoretical development and empirical investigation.
 
@@ -344,7 +344,7 @@ The long-term aim would be to develop a multidisciplinary research framework tha
 
 ### 9. Final project
 
-Instead of a traditional examination, each student would develop an individual research, development or innovation project based on their professional interests.
+Instead of a traditional examination, each participant would develop an individual research, development or innovation project based on their professional interests.
 
 The project could be a technical solution, an organizational development plan, a security strategy, an educational intervention or a scientific research proposal.
 
