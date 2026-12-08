@@ -45,6 +45,10 @@ title: Cybersecurity Learning Portfolio
 
 <p class="entry-description">My dream cyber security course exploring technology, human factors, leadership, employee wellbeing and organizational cyber resilience, including a preliminary concept for future multidisciplinary research.</p>
 
+### [H8 – Beyond the Classroom]({{ '/h8.html' | relative_url }})
+
+<p class="entry-description">Independent learning, personal cyber security development and professional exploration beyond the mandatory course assignments.</p>
+
 ## Learning diary
 
 What I tried, what I learned and what I want to explore next.
