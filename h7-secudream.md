@@ -326,7 +326,7 @@ My aim would be to explore cyber security as part of a broader understanding of 
 
 #### Preliminary conceptual model
 
-![SecuDream – Built on Trust](h7-research-model.jpg)
+![SecuDream – Built on Trust](imagesh7-research-model.jpg)
 
 *Figure 1. SecuDream™ – Built on Trust. My dream cyber security course and a preliminary conceptual model for future multidisciplinary research. Concept and content: Mia Roos (2026). AI-generated illustration.*
 
