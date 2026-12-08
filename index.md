@@ -41,6 +41,10 @@ title: Cybersecurity Learning Portfolio
 
 <p class="entry-description">Exploring cybersecurity maturity assessment using Traficom's Cybermeter, with a focus on identity and access management, multidisciplinary collaboration and healthcare cybersecurity.</p>
 
+### [H7 – SecuDream™: Built on Trust]({{ '/h7-secudream.html' | relative_url }})
+
+<p class="entry-description">My dream cyber security course exploring technology, human factors, leadership, employee wellbeing and organizational cyber resilience, including a preliminary concept for future multidisciplinary research.</p>
+
 ## Learning diary
 
 What I tried, what I learned and what I want to explore next.
